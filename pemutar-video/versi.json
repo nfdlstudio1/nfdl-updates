@@ -1,8 +1,8 @@
 {
   "app": "pemutar-video",
-  "version": "1.0.1",
-  "versionCode": 101,
-  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-video-v1.0.1/PemutarVideo-v1.0.1.apk",
-  "sha256": "db3d1f3a677f85d23ae7fc1ed3aef2e826059c827bb0b46099d622980328962c",
-  "notes": "Perbaikan ketuk dua kali kanan/kiri maju/mundur, tombol play, dan sembunyi/muncul kontrol."
+  "version": "1.1.0",
+  "versionCode": 110,
+  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-video-v1.1.0/PemutarVideo-v1.1.0.apk",
+  "sha256": "8afdddc3d5fa526cd0c916877051e871daa8de976b86326c1343801bded61817",
+  "notes": "Tampilan baru bersih, menu titik tiga, delapan tema, kartu video lencana durasi, panel kontrol melayang."
 }
