@@ -1,7 +1,7 @@
 {
   "app": "pemutar-musik",
-  "version": "1.2.0",
-  "versionCode": 120,
+  "version": "1.2.1",
+  "versionCode": 121,
   "tanggal": "2026-12-20",
-  "catatan": "Favorit, riwayat, pengaturan, tema, daftar putar, dan lagu tambahan tersimpan awet; lima tema tampilan."
+  "catatan": "Perbaikan lagu dari penyimpanan HP tidak bisa diputar; diputar langsung dari file asli tanpa salinan."
 }
