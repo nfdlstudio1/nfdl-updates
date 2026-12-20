@@ -1,7 +1,7 @@
 {
   "app": "pemutar-musik",
-  "version": "1.2.1",
-  "versionCode": 121,
+  "version": "1.2.2",
+  "versionCode": 122,
   "tanggal": "2026-12-20",
-  "catatan": "Perbaikan lagu dari penyimpanan HP tidak bisa diputar; diputar langsung dari file asli tanpa salinan."
+  "catatan": "Kotak cari lagu diperbaiki; menu Tambah Lagu sampai Tema dibuat lebih menarik dengan kartu berikon dan pratinjau tema."
 }
