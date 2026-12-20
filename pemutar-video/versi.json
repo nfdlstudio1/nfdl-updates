@@ -1,8 +1,8 @@
 {
   "app": "pemutar-video",
-  "version": "1.1.1",
-  "versionCode": 111,
-  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-video-v1.1.1/PemutarVideo-v1.1.1.apk",
-  "sha256": "f4eaf5f27cb1a69caf73398263f84619eba2a175c352d26288d76f221d9f00c4",
-  "notes": "Panel kontrol tidak lagi menutupi video, ikon digambar ulang mengikuti tema, chip kecepatan utuh."
+  "version": "1.1.2",
+  "versionCode": 112,
+  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-video-v1.1.2/PemutarVideo-v1.1.2.apk",
+  "sha256": "ece99b170633aff3949174c9a749aa5f7a3a7a0fa0ec2b43900ff4d95e6c28d0",
+  "notes": "Perbaikan tombol berikutnya/sebelumnya: selalu merespons, video rusak dilewati, pesan jelas di ujung daftar."
 }
