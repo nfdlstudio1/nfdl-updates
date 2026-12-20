@@ -1,9 +1,9 @@
 {
   "app": "pemutar-musik",
-  "version": "1.2.3",
-  "versionCode": 123,
+  "version": "1.3.0",
+  "versionCode": 130,
   "tanggal": "2026-12-20",
-  "catatan": "APK jembatan yang bisa update sendiri dari GitHub: unduh dan pasang update dari dalam aplikasi, hash dicocokkan dulu.",
-  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-musik-v1.2.3/PemutarMusik-v1.2.3.apk",
-  "sha256": "fdc1507f46cbea76c9aa80aee732823da1f0623924124a26e9a45a86628fcda1"
+  "catatan": "Putar di latar, kontrol notifikasi dan layar kunci, pindai musik HP, perbaikan tombol play, pencarian lirik dengan tombol Cari Lirik.",
+  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-musik-v1.3.0/PemutarMusik-v1.3.0.apk",
+  "sha256": "2ec234687e5a41330885cffb72f4f256966847a8c640d1a7f82efe98c4e763e8"
 }
