@@ -1,8 +1,8 @@
 {
   "app": "pemutar-musik",
-  "version": "1.4.0",
-  "versionCode": 140,
-  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-musik-v1.4.0/PemutarMusik-v1.4.0.apk",
-  "sha256": "df5558d3d27b3d7472aa03abafe25e2c1a9779bb9337a58179a60e6cd3143c6f",
-  "notes": "Panel pemutar bisa ditarik ke atas jadi pemutar penuh, layar utama bersih, menu titik tiga, delapan tema."
+  "version": "1.5.0",
+  "versionCode": 150,
+  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-musik-v1.5.0/PemutarMusik-v1.5.0.apk",
+  "sha256": "983f3712da98867afd505e234525a1ed843e0863cf806b553cae40a5c4ebec44",
+  "notes": "Tampilan lebih hidup: latar mengikuti warna sampul, spektrum bergerak, transisi halus, garis kemajuan panel bawah."
 }
