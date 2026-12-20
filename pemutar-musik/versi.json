@@ -1,9 +1,8 @@
 {
   "app": "pemutar-musik",
-  "version": "1.3.1",
-  "versionCode": 131,
-  "tanggal": "2026-12-20",
-  "catatan": "Perbaikan tombol play yang kadang error; elemen cari di bawah tombol play dibuang, tombol Cari Lirik pindah ke samping judul lagu.",
-  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-musik-v1.3.1/PemutarMusik-v1.3.1.apk",
-  "sha256": "2b68f46b3267d9c86b617650313cc5e79cd0f24ea5b537cc37de22305cceeee0"
+  "version": "1.3.2",
+  "versionCode": 132,
+  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-musik-v1.3.2/PemutarMusik-v1.3.2.apk",
+  "sha256": "0fb9eb2aad429f16c5e33579dcd30351ad03945a14b2a38d74ce5677d38ae508",
+  "notes": "Perbaikan label menu dua baris yang kepotong: Tambah Lagu, Pindai Musik HP, Daftar Putar, Timer Tidur, Periksa Update, dan Semua Lagu kini tampil utuh."
 }
