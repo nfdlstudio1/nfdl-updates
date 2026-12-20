@@ -1,8 +1,8 @@
 {
   "app": "laundrypro",
-  "version": "1.0.0",
-  "versionCode": 100,
-  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/laundrypro-v1.0.0/LaundryPro-v1.0.0.apk",
-  "sha256": "13f6a6c7c70ee3a51555d833d7b995e3e95cb0b150616b7c6f0a7018992d1d24",
-  "notes": "LaundryPro pertama: kasir laundry, nota WhatsApp, status cucian, laporan."
+  "version": "1.0.1",
+  "versionCode": 101,
+  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/laundrypro-v1.0.1/LaundryPro-v1.0.1.apk",
+  "sha256": "94bc5d8ea98a658921f01f04cf9e82895039ccb451bf51ecdf813c1b452180fe",
+  "notes": "Kartu daftar lebih ringkas, detail hanya saat diklik."
 }
