@@ -1,0 +1,7 @@
+{
+  "app": "pemutar-musik",
+  "version": "1.1.0",
+  "versionCode": 110,
+  "tanggal": "2026-12-20",
+  "catatan": "Fitur favorit, antrean, equalizer, timer tidur, lirik, baru diputar, dan tombol Periksa Update."
+}
