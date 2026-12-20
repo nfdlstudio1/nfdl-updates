@@ -1,8 +1,8 @@
 {
   "app": "pemutar-video",
-  "version": "1.0.0",
-  "versionCode": 100,
-  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-video-v1.0.0/PemutarVideo-v1.0.0.apk",
-  "sha256": "b2b596e41fcae4d3b81c660ee0d554679f0b90e3161b1493042a7ae549466675",
-  "notes": "Rilis pertama Pemutar Video: pindai video HP, layar penuh, favorit, riwayat, antrean, lima tema, update dari dalam aplikasi."
+  "version": "1.0.1",
+  "versionCode": 101,
+  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-video-v1.0.1/PemutarVideo-v1.0.1.apk",
+  "sha256": "db3d1f3a677f85d23ae7fc1ed3aef2e826059c827bb0b46099d622980328962c",
+  "notes": "Perbaikan ketuk dua kali kanan/kiri maju/mundur, tombol play, dan sembunyi/muncul kontrol."
 }
