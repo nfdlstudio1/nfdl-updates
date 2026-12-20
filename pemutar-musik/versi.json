@@ -1,7 +1,9 @@
 {
   "app": "pemutar-musik",
-  "version": "1.2.2",
-  "versionCode": 122,
+  "version": "1.2.3",
+  "versionCode": 123,
   "tanggal": "2026-12-20",
-  "catatan": "Kotak cari lagu diperbaiki; menu Tambah Lagu sampai Tema dibuat lebih menarik dengan kartu berikon dan pratinjau tema."
+  "catatan": "APK jembatan yang bisa update sendiri dari GitHub: unduh dan pasang update dari dalam aplikasi, hash dicocokkan dulu.",
+  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-musik-v1.2.3/PemutarMusik-v1.2.3.apk",
+  "sha256": "fdc1507f46cbea76c9aa80aee732823da1f0623924124a26e9a45a86628fcda1"
 }
