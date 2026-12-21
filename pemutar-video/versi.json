@@ -1,8 +1,8 @@
 {
   "app": "pemutar-video",
-  "version": "1.2.2",
-  "versionCode": 122,
-  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-video-v1.2.2/PemutarVideo-v1.2.2.apk",
-  "sha256": "60883db0fc1d7285b8e7db2ba8a916723b6b3d97a7b36a810a64e37ad0f528e4",
-  "notes": "Perbaikan baris kontrol: urutan acak, sebelumnya, putar di tengah, berikutnya, ulangi, dengan jarak yang rata."
+  "version": "1.2.3",
+  "versionCode": 123,
+  "apkUrl": "https://github.com/nfdlstudio1/nfdl-updates/releases/download/pemutar-video-v1.2.3/PemutarVideo-v1.2.3.apk",
+  "sha256": "91b634e33fb01802c859efad3e7e242555a577d3446393b4a381d16dc335f8bc",
+  "notes": "Header di atas video dikecilkan agar lebih ramping; titik tiga tetap gampang diketuk."
 }
